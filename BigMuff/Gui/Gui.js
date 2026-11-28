@@ -29,7 +29,6 @@ export default class BigMuffGui extends HTMLElement {
     this._root.innerHTML = `<style>	
       :host {
         display: block;
-        box-shadow: 4px 5px 6px rgba(0, 0, 0, 0.7), inset -2px -2px 5px 0px rgba(0, 0, 0, 0.2), inset 3px 1px 1px 4px rgba(255, 255, 255, 0.2), 1px 0px 1px 0px rgba(0, 0, 0, 0.9), 0 2px 1px 0 rgba(0, 0, 0, 0.9), 1px 1px 1px 0px rgba(0, 0, 0, 0.9);
         /*background: linear-gradient(rgb(255, 255, 255), rgb(205, 205, 205));*/
         position: relative;
         width: 200px;
@@ -50,6 +49,8 @@ export default class BigMuffGui extends HTMLElement {
         background-size: 200px 262px;
         width: 100%;
         height: 100%;
+        box-shadow: 4px 5px 6px rgba(0, 0, 0, 0.7), inset -2px -2px 5px 0px rgba(0, 0, 0, 0.2), inset 3px 1px 1px 4px rgba(255, 255, 255, 0.2), 1px 0px 1px 0px rgba(0, 0, 0, 0.9), 0 2px 1px 0 rgba(0, 0, 0, 0.9), 1px 1px 1px 0px rgba(0, 0, 0, 0.9);
+        border-radius: 5px;
     }
 
     .knob,
